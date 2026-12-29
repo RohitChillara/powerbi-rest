@@ -7,7 +7,10 @@ authors = [
     { name = "Rohit Chillara", email = "rohitchillara@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "dotenv>=0.9.9",
+    "msal>=1.40.0",
+]
 
 [project.scripts]
 pbi-rest = "pbi_rest:main"
